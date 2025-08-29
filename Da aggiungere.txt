@@ -1,0 +1,6 @@
+ISO/IEC 27035: linee guida per l’identificazione, l’analisi e la risposta agli incidenti informatici, con indicazioni sulle misure di prevenzione.
+
+Il Fattore di Rischio Calcolato è LIMITATO, è collocato su un livello superiore rispetto al rischio minimo, pur mantenendosi al di sotto della soglia del rischio medio. È consigliato un monitoraggio costante e l’adozione di misure preventive proporzionate, per evitare che possibili vulnerabilità evolvano in criticità significative
+
+
+Il Fattore di Rischio Calcolato è MEDIO: a questo livello le conseguenze non possono più essere considerate trascurabili e richiedono un’attenzione significativa. È opportuno adottare strategie preventive mirate pianificando interventi correttivi, in modo tale da evitare che le vulnerabilità individuate si trasformino in minacce concrete per l’integrità, la riservatezza e la disponibilità delle informazioni.
